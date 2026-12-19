@@ -46,6 +46,22 @@
 | [**dotnet-rag-lab**](https://github.com/Anilduz/dotnet-rag-lab) | Retrieval-augmented generation over Turkish documents with Microsoft.Extensions.AI, pgvector and local models via Ollama. |
 | [**ECommerceApi**](https://github.com/Anilduz/ECommerceApi) | Layered ASP.NET Core Web API with repositories, services, DTOs and global exception middleware. |
 
+<details>
+<summary><b>More projects</b></summary>
+<br/>
+
+| Project | |
+| --- | --- |
+| [AspNetCoreIdentityApp](https://github.com/Anilduz/AspNetCoreIdentityApp.Web) | ASP.NET Core Identity: roles, claims, policies, Facebook login, email password reset |
+| [RedisCacheDemo](https://github.com/Anilduz/Redis-In-Memory-Repository-Web) | Cache-aside with `IDistributedCache` and Redis, eviction on write |
+| [SitemapMetaScanner](https://github.com/Anilduz/Read-Html-Source-Console-App) | Concurrent sitemap crawler that audits titles, descriptions and Open Graph tags |
+| [ECommerceWeb](https://github.com/Anilduz/ECommerceWEB) | ASP.NET Core MVC storefront with session cart and checkout |
+| [LibraryMvc](https://github.com/Anilduz/MVCExample) | MVC + EF Core SQLite catalog with search, paging and validation |
+| [MyCity](https://github.com/Anilduz/MyCityAndroidApp) | Android app (Java) listing Turkey's provinces |
+| [Learning repos](https://github.com/Anilduz/csharp101) | [C# 101](https://github.com/Anilduz/csharp101), [Web API path](https://github.com/Anilduz/dotnetcore), [Java 101](https://github.com/Anilduz/Java101), [JavaScript](https://github.com/Anilduz/Javascript) |
+
+</details>
+
 ---
 
 ### 🎓 Background
@@ -57,5 +73,4 @@
 
 ### 📫 Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
 [![GitHub](https://img.shields.io/badge/GitHub-Anilduz-181717?style=flat-square&logo=github)](https://github.com/Anilduz)
