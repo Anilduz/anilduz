@@ -41,6 +41,11 @@
 | --- | --- |
 | [**KvkkLint**](https://github.com/Anilduz/kvkklint) | Static checker for Turkish KVKK form compliance (privacy notice links, separate consents, cookie-gated analytics). CLI, GitHub Action and MCP server so AI agents can check the forms they generate. |
 | [**SlopSentry**](https://github.com/Anilduz/slopsentry) | Stops AI coding agents from installing hallucinated or typosquatted NuGet packages, via a Claude Code hook, a CLI scanner and an MSBuild gate. |
+| [**LlmTaint.Analyzers**](https://github.com/Anilduz/llmtaint.analyzers) | Roslyn analyzers that catch prompt injection and unsafe tool use in C# LLM apps (Microsoft.Extensions.AI, Semantic Kernel). |
+| [**Tantrum**](https://github.com/Anilduz/tantrum) | Fault injection for .NET LLM apps: make any `IChatClient` fail like real providers do (429s, timeouts, broken JSON, cut streams). |
+| [**KvkkRedaction**](https://github.com/Anilduz/kvkkredaction) | Turkish PII (TCKN, VKN, IBAN, phone, plate) classification and redaction for .NET logging and LLM prompts. |
+| [**Harfbekci**](https://github.com/Anilduz/harfbekci) | Catches and repairs the mojibake, U+FFFD and line-ending churn AI coding agents leave in Turkish text. |
+| [**TokenVergisi**](https://github.com/Anilduz/tokenvergisi) | Measures how many more tokens Turkish costs than English across LLM tokenizers, with prompt-diet tips. |
 | [**TurkishI.Analyzers**](https://github.com/Anilduz/TurkishI.Analyzers) | Roslyn analyzer + code fixes that catch Turkish `İ/ı` culture bugs at compile time. Shipped as a NuGet package. |
 | [**QuakeStream**](https://github.com/Anilduz/QuakeStream) | Real-time earthquake feed for Türkiye: background ingestion, SignalR push and a live Blazor map, orchestrated with .NET Aspire. |
 | [**OutboxKit**](https://github.com/Anilduz/OutboxKit) | Transactional Outbox/Inbox for .NET on PostgreSQL + RabbitMQ, with Testcontainers tests and OpenTelemetry tracing. |
