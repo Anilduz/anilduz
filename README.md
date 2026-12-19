@@ -39,6 +39,8 @@
 
 | Project | What it shows |
 | --- | --- |
+| [**KvkkLint**](https://github.com/Anilduz/kvkklint) | Static checker for Turkish KVKK form compliance (privacy notice links, separate consents, cookie-gated analytics). CLI, GitHub Action and MCP server so AI agents can check the forms they generate. |
+| [**SlopSentry**](https://github.com/Anilduz/slopsentry) | Stops AI coding agents from installing hallucinated or typosquatted NuGet packages, via a Claude Code hook, a CLI scanner and an MSBuild gate. |
 | [**TurkishI.Analyzers**](https://github.com/Anilduz/TurkishI.Analyzers) | Roslyn analyzer + code fixes that catch Turkish `İ/ı` culture bugs at compile time. Shipped as a NuGet package. |
 | [**QuakeStream**](https://github.com/Anilduz/QuakeStream) | Real-time earthquake feed for Türkiye: background ingestion, SignalR push and a live Blazor map, orchestrated with .NET Aspire. |
 | [**OutboxKit**](https://github.com/Anilduz/OutboxKit) | Transactional Outbox/Inbox for .NET on PostgreSQL + RabbitMQ, with Testcontainers tests and OpenTelemetry tracing. |
