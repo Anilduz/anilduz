@@ -39,6 +39,9 @@
 
 | Project | What it shows |
 | --- | --- |
+| [**Contractual**](https://github.com/Anilduz/Contractual) | Contract tests for `IChatClient` and `IEmbeddingGenerator` implementations: cancellation, streaming, tool calls. [Docs](https://anilduz.com/docs) · [NuGet](https://www.nuget.org/packages/Contractual) |
+| [**Parlance**](https://github.com/Anilduz/Parlance) | Checks that LLM output fits the requested locale: formal or informal address, number and date formats, diacritics. [Docs](https://anilduz.com/docs) · [NuGet](https://www.nuget.org/packages/Parlance) |
+| [**Placebo.Analyzers**](https://github.com/Anilduz/Placebo.Analyzers) | Roslyn analyzers that catch tests that can never fail. [Docs](https://anilduz.com/docs) · [NuGet](https://www.nuget.org/packages/Placebo.Analyzers) |
 | [**KvkkLint**](https://github.com/Anilduz/kvkklint) | Static checker for Turkish KVKK form compliance (privacy notice links, separate consents, cookie-gated analytics). CLI, GitHub Action and MCP server so AI agents can check the forms they generate. |
 | [**SlopSentry**](https://github.com/Anilduz/slopsentry) | Stops AI coding agents from installing hallucinated or typosquatted NuGet packages, via a Claude Code hook, a CLI scanner and an MSBuild gate. |
 | [**LlmTaint.Analyzers**](https://github.com/Anilduz/llmtaint.analyzers) | Roslyn analyzers that catch prompt injection and unsafe tool use in C# LLM apps (Microsoft.Extensions.AI, Semantic Kernel). |
@@ -46,8 +49,8 @@
 | [**KvkkRedaction**](https://github.com/Anilduz/kvkkredaction) | Turkish PII (TCKN, VKN, IBAN, phone, plate) classification and redaction for .NET logging and LLM prompts. |
 | [**Harfbekci**](https://github.com/Anilduz/harfbekci) | Catches and repairs the mojibake, U+FFFD and line-ending churn AI coding agents leave in Turkish text. |
 | [**TokenVergisi**](https://github.com/Anilduz/tokenvergisi) | Measures how many more tokens Turkish costs than English across LLM tokenizers, with prompt-diet tips. |
-| [**TurkishI.Analyzers**](https://github.com/Anilduz/TurkishI.Analyzers) | Roslyn analyzer + code fixes that catch Turkish `İ/ı` culture bugs at compile time. Shipped as a NuGet package. |
-| [**QuakeStream**](https://github.com/Anilduz/QuakeStream) | Real-time earthquake feed for Türkiye: background ingestion, SignalR push and a live Blazor map, orchestrated with .NET Aspire. |
+| [**TurkishI.Analyzers**](https://github.com/Anilduz/TurkishI.Analyzers) | Roslyn analyzer + code fixes that catch Turkish `İ/ı` culture bugs at compile time. |
+| [**QuakeStream**](https://github.com/Anilduz/QuakeStream) | Real-time earthquake feed for Türkiye: background ingestion, SignalR push and a live Blazor map, orchestrated with .NET Aspire. Live at [depremler.site](https://depremler.site). |
 | [**OutboxKit**](https://github.com/Anilduz/OutboxKit) | Transactional Outbox/Inbox for .NET on PostgreSQL + RabbitMQ, with Testcontainers tests and OpenTelemetry tracing. |
 | [**EdgeGate**](https://github.com/Anilduz/EdgeGate) | YARP-based API gateway with per-tenant rate limiting, JWT validation and Redis caching. |
 | [**dotnet-rag-lab**](https://github.com/Anilduz/dotnet-rag-lab) | Retrieval-augmented generation over Turkish documents with Microsoft.Extensions.AI, pgvector and local models via Ollama. |
@@ -80,4 +83,7 @@
 
 ### 📫 Contact
 
+[![Website](https://img.shields.io/badge/Website-anilduz.com-0A7E8C?style=flat-square)](https://anilduz.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-anilduz-0A66C2?style=flat-square)](https://www.linkedin.com/in/anilduz)
+[![NuGet](https://img.shields.io/badge/NuGet-Anilduzdev-004880?style=flat-square&logo=nuget)](https://www.nuget.org/profiles/Anilduzdev)
 [![GitHub](https://img.shields.io/badge/GitHub-Anilduz-181717?style=flat-square&logo=github)](https://github.com/Anilduz)
